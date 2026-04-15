@@ -1,6 +1,67 @@
-*{
-    margin: 0px;
-    padding: 0px;
-    box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  box-shadow: 2px 2px 10px rgba(182, 182, 182, 0.5);
+}
+.navigation ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+.navigation a {
+  text-decoration: none;
+  color: black;
+}
+.hero_section {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url(./images/bg2.jpg);
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-position: center;
+}
+.hero_content {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+}
+.hero_content h2 {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+.hero_content p {
+  color: rgb(88, 88, 88);
+  margin-bottom: 20px;
+}
+.hero_btn_container {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.hero_btn_container button {
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.hero_btn1 {
+    background: black;
+    color: white;
+}
+.hero_btn2 {
+    background: none;
+}
+.hero_btn2:hover {
+    background: black;
+    color: white;
 }
